@@ -187,8 +187,19 @@ export default function Footer() {
       </div>
 
       {/* Red Bottom Bar */}
-      <div className="bg-[#cc0000] text-white py-4 text-center text-xs font-semibold tracking-wider">
+      <div className="bg-[#cc0000] text-white py-4 text-center text-xs font-semibold tracking-wider space-y-1">
         <p>© 2025 V.Raj Agro. All Rights Reserved.</p>
+        <p className="text-white/80 font-normal">
+          Developed by{' '}
+          <a
+            href="https://www.arnavtrinity.si/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-white underline underline-offset-2 hover:text-white/70 transition-colors"
+          >
+            Arnav Trinity
+          </a>
+        </p>
       </div>
     </footer>
   );
